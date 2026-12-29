@@ -1,0 +1,13 @@
+# Never commit installer binaries to git history.
+# Always upload .exe and .dmg files as GitHub Release assets.
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+*.apk
+*.aab
+*.ipa
+.DS_Store
