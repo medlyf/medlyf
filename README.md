@@ -39,7 +39,13 @@ This repository hosts official **desktop installers** for **Medlyf** via [GitHub
 
 ### Mobile Apps (Android & iOS)
 
-Android (APK / Play Store) and iOS apps are **not** distributed through GitHub Releases. Please visit our official website for store and download links:
+Android and iOS apps are **not** distributed as APKs/IPAs on GitHub Releases. Official store listings *(coming soon — links go live upon launch)*:
+
+| App | Google Play (Android) | App Store (iOS) |
+|---|---|---|
+| **Medlyf Partner** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.partner) | [App Store](https://apps.apple.com/app/id6851029648) |
+| **Medlyf Doctor** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.doctor) | [App Store](https://apps.apple.com/app/id6851029953) |
+| **Medlyf Patient** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.patient) | [App Store](https://apps.apple.com/app/id6851030187) |
 
 - **Website:** [https://medlyf.in](https://medlyf.in)
 - **Download Page:** [https://medlyf.in/download](https://medlyf.in/download)
