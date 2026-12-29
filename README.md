@@ -10,7 +10,7 @@
   <p><strong>Official Desktop Downloads &amp; Release Hub for Medlyf.</strong></p>
 
   <p>
-    <a href="https://github.com/medlyf/medlyf/releases"><strong>Download Latest Release</strong></a> ·
+    <a href="https://medlyf.in/download"><strong>Download Medlyf</strong></a> ·
     <a href="https://medlyf.in"><strong>Official Website</strong></a> ·
     <a href="mailto:hello@medlyf.in"><strong>Support</strong></a>
   </p>
@@ -26,29 +26,13 @@
 
 ## Downloads
 
-This repository hosts official **desktop installers** for **Medlyf** via [GitHub Releases](https://github.com/medlyf/medlyf/releases).
+To download the latest version of **Medlyf** for **Windows (`.exe`)**, **macOS (`.dmg`)**, **Android**, and **iOS**, visit our official download page:
 
-### Desktop Apps (GitHub Releases)
+👉 **[https://medlyf.in/download](https://medlyf.in/download)**
 
-| Platform | Format | Download |
-|---|---|---|
-| **Windows** | `.exe` installer | [Latest Releases](https://github.com/medlyf/medlyf/releases) |
-| **macOS** | `.dmg` installer | [Latest Releases](https://github.com/medlyf/medlyf/releases) |
+Official desktop release installers (`.exe` and `.dmg`) are hosted via [GitHub Releases](https://github.com/medlyf/medlyf/releases) and linked directly from our website.
 
-> Source code is maintained in private repositories. Only official, versioned release installers are published under GitHub Releases.
-
-### Mobile Apps (Android & iOS)
-
-Android and iOS apps are **not** distributed as APKs/IPAs on GitHub Releases. Official store listings *(coming soon — links go live upon launch)*:
-
-| App | Google Play (Android) | App Store (iOS) |
-|---|---|---|
-| **Medlyf Partner** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.partner) | [App Store](https://apps.apple.com/app/id6851029648) |
-| **Medlyf Doctor** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.doctor) | [App Store](https://apps.apple.com/app/id6851029953) |
-| **Medlyf Patient** | [Play Store](https://play.google.com/store/apps/details?id=com.medlyf.patient) | [App Store](https://apps.apple.com/app/id6851030187) |
-
-- **Website:** [https://medlyf.in](https://medlyf.in)
-- **Download Page:** [https://medlyf.in/download](https://medlyf.in/download)
+> Source code is maintained in private repositories. Only official, versioned desktop installers are published under GitHub Releases.
 
 ---
 
